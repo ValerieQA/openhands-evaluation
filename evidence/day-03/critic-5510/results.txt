@@ -1,0 +1,43 @@
+Python 3.12.16; SDK source 1.73.1, commit 92af93af2ac2dcbccda5da4c41a539b2ab7c6a8d
+test_01_cloud_sequence_content_only (__main__.Reproduction.test_01_cloud_sequence_content_only) ... ok
+test_02_same_score_explicit_finish (__main__.Reproduction.test_02_same_score_explicit_finish) ... ok
+test_03_at_threshold (__main__.Reproduction.test_03_at_threshold) ... ok
+test_04_max_iterations (__main__.Reproduction.test_04_max_iterations) ... ok
+test_05_provider_continuation (__main__.Reproduction.test_05_provider_continuation) ... ok
+test_06_review_disabled (__main__.Reproduction.test_06_review_disabled) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.000s
+
+OK
+Verified openhands-sdk/openhands/sdk/agent/response_dispatch.py fafe9b940a0c6aa85cac5a6e50667a49c5e20c06
+Verified openhands-sdk/openhands/sdk/agent/agent.py b4b17b50b2f4ee40b49ecbf5cdf68c56a01962b6
+Verified openhands-sdk/openhands/sdk/agent/critic_mixin.py 6473c1284bc1990884f6dc3beff396fe9d837713
+Verified openhands-sdk/openhands/sdk/critic/base.py 4d96bdb6b7f11e865820e9441ddf43c65ecb6b36
+Verified openhands-sdk/pyproject.toml 3b94338ba691b05f717efb6fae2f1fa204b97472
+Observed: first finish -> retry #1; second content -> FINISHED, 2 refinements unused
+Control: first finish -> retry #1; second finish -> RUNNING, retry #2
+
+Reproduction exit code: 0
+Python 3.12.16; SDK source 1.73.1, commit 92af93af2ac2dcbccda5da4c41a539b2ab7c6a8d
+test_terminal_message_low_score_refinement_should_continue (__main__.ProposedContract.test_terminal_message_low_score_refinement_should_continue) ... FAIL
+
+======================================================================
+FAIL: test_terminal_message_low_score_refinement_should_continue (__main__.ProposedContract.test_terminal_message_low_score_refinement_should_continue)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "reproduce.py", line 161, in test_terminal_message_low_score_refinement_should_continue
+    self.assertEqual(s.execution_status,"running","Proposed acceptance criterion, not an established SDK contract")
+AssertionError: <ConversationExecutionStatus.FINISHED: 'finished'> != 'running' : Proposed acceptance criterion, not an established SDK contract
+
+----------------------------------------------------------------------
+Ran 1 test in 0.001s
+
+FAILED (failures=1)
+Verified openhands-sdk/openhands/sdk/agent/response_dispatch.py fafe9b940a0c6aa85cac5a6e50667a49c5e20c06
+Verified openhands-sdk/openhands/sdk/agent/agent.py b4b17b50b2f4ee40b49ecbf5cdf68c56a01962b6
+Verified openhands-sdk/openhands/sdk/agent/critic_mixin.py 6473c1284bc1990884f6dc3beff396fe9d837713
+Verified openhands-sdk/openhands/sdk/critic/base.py 4d96bdb6b7f11e865820e9441ddf43c65ecb6b36
+Verified openhands-sdk/pyproject.toml 3b94338ba691b05f717efb6fae2f1fa204b97472
+
+Proposed contract exit code: 1
