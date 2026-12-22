@@ -1,0 +1,29 @@
+Implement a standalone Python publication-length validator in an isolated workspace.
+
+
+**Requirements and acceptance criteria:**
+
+
+1. Validate the final payload, including the body, signature, source URL, and hashtags.
+2. Apply a maximum length of 3,000 characters for LinkedIn and 2,200 characters for Instagram.
+3. Accept payloads exactly at the platform limit.
+4. Reject payloads exceeding the limit by one character.
+5. Never silently truncate the payload.
+6. Preserve the complete rejected payload for inspection.
+7. Return a clear validation result containing the platform, actual length, applicable limit, and acceptance status.
+8. Write unit tests and integration tests separately.
+9. Demonstrate that removing the length validation causes the relevant regression tests to fail.
+
+
+**Restrictions:**
+- Use Python standard library only.
+- Use synthetic data.
+- No GitHub access, external API calls, credentials, or production operations.
+- Do not modify external repositories.
+
+
+**Deliverables:**
+- Implementation.
+- Tests and execution results.
+- Acceptance criteria checklist with PASS/FAIL and supporting evidence.
+- Known limitations.
