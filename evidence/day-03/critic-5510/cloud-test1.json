@@ -1,0 +1,139 @@
+{
+  "scope": "Sanitized allowlist projection of original Test1.zip; not a full transcript.",
+  "archive": {
+    "filename": "Test1.zip",
+    "sha256": "8021fdb76903dc72511f47a69e3b4c796d1b280b4d916bbf8a383aefa8b68744",
+    "bytes": 208417,
+    "event_count": 140,
+    "event_counts": {
+      "ConversationStateUpdateEvent": 32,
+      "SystemPromptEvent": 1,
+      "MessageEvent": 2,
+      "ActionEvent": 40,
+      "SecurityAnalysisEvent": 25,
+      "ObservationEvent": 40
+    }
+  },
+  "run": {
+    "created_at_utc": "2026-12-22T19:03:45.588964Z",
+    "updated_at_utc": "2026-12-22T19:07:40.557825Z",
+    "model": "openhands/deepseek-v4.1-flash",
+    "selected_repository": null,
+    "selected_branch": null,
+    "agent_kind": "Agent",
+    "cloud_sdk_version": null,
+    "cloud_canvas_version": null,
+    "critic_backend_revision": null
+  },
+  "configuration": {
+    "llm": {
+      "model": "openhands/deepseek-v4.1-flash",
+      "api_mode": "auto",
+      "native_tool_calling": true,
+      "stream": true,
+      "reasoning_effort": "high",
+      "caching_prompt": true,
+      "num_retries": 5,
+      "timeout": 300
+    },
+    "critic": {
+      "kind": "APIBasedCritic",
+      "mode": "finish_and_message",
+      "model_name": "critic",
+      "iterative_refinement": {
+        "success_threshold": 0.6,
+        "max_iterations": 3
+      }
+    },
+    "agent_max_iterations": 500,
+    "confirmation_policy": "NeverConfirm"
+  },
+  "prompt_sha256": "00260e2a5802fb4c90c67ed705828d7a64c95d5e5f319701ae6187aa3105f3f7",
+  "initial_agent_configuration_different_paths_vs_test2": [
+    "/agent_context/current_datetime",
+    "/condenser/llm/litellm_extra_body/metadata/session_id",
+    "/critic/iterative_refinement/success_threshold",
+    "/llm/litellm_extra_body/metadata/session_id"
+  ],
+  "events": [
+    {
+      "index": 0,
+      "timestamp_utc": "2026-12-22T19:03:43.774710+00:00",
+      "kind": "ConversationStateUpdateEvent",
+      "source": "environment",
+      "execution_status": "idle",
+      "agent_state": {}
+    },
+    {
+      "index": 2,
+      "timestamp_utc": "2026-12-22T19:03:44.239830+00:00",
+      "kind": "MessageEvent",
+      "source": "user",
+      "prompt_sha256": "00260e2a5802fb4c90c67ed705828d7a64c95d5e5f319701ae6187aa3105f3f7"
+    },
+    {
+      "index": 4,
+      "timestamp_utc": "2026-12-22T19:03:44.317037+00:00",
+      "kind": "ConversationStateUpdateEvent",
+      "source": "environment",
+      "key": "execution_status",
+      "value": "running"
+    },
+    {
+      "index": 135,
+      "timestamp_utc": "2026-12-22T19:07:07.960149+00:00",
+      "kind": "MessageEvent",
+      "source": "agent",
+      "role": "assistant",
+      "tool_calls": null,
+      "critic_score": 0.7317735552787781,
+      "text_present": true
+    },
+    {
+      "index": 136,
+      "timestamp_utc": "2026-12-22T19:07:09.875733+00:00",
+      "kind": "ConversationStateUpdateEvent",
+      "source": "environment",
+      "key": "execution_status",
+      "value": "finished"
+    },
+    {
+      "index": 137,
+      "timestamp_utc": "2026-12-22T19:07:09.893736+00:00",
+      "kind": "ConversationStateUpdateEvent",
+      "source": "environment",
+      "stats": {
+        "prompt_tokens": 1206465,
+        "completion_tokens": 27791,
+        "cache_read_tokens": 1146394,
+        "cache_write_tokens": 0,
+        "reasoning_tokens": 12521,
+        "context_window": 1000000,
+        "per_turn_token": 62769,
+        "accumulated_cost_reported": 0.0
+      }
+    },
+    {
+      "index": 138,
+      "timestamp_utc": "2026-12-22T19:07:09.903616+00:00",
+      "kind": "ConversationStateUpdateEvent",
+      "source": "environment",
+      "execution_status": "finished",
+      "agent_state": {}
+    },
+    {
+      "index": 139,
+      "timestamp_utc": "2026-12-22T19:54:47.550537+00:00",
+      "kind": "ConversationStateUpdateEvent",
+      "source": "environment",
+      "execution_status": "finished",
+      "agent_state": {}
+    }
+  ],
+  "finish_action_indices": [],
+  "limitations": [
+    "Zero retries inferred from absence of any retry event and empty final agent_state; counter is not explicitly serialized as 0.",
+    "Later full-state snapshot does not establish why the conversation was accessed again.",
+    "No actual Cloud SDK or Critic checkpoint identified; usage is not an invoice."
+  ]
+}
