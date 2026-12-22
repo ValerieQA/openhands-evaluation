@@ -1,0 +1,182 @@
+{
+  "scope": "Sanitized allowlist projection of a single Cloud conversation export; not a full raw transcript.",
+  "archive": {
+    "filename": "Test2.zip",
+    "sha256": "5c724acd50d4536815e4d30fb2a3b82ca0907a735191f4a87de4ef0a2cfa198a",
+    "bytes": 560365,
+    "event_count": 415,
+    "event_counts": {
+      "ConversationStateUpdateEvent": 93,
+      "SystemPromptEvent": 1,
+      "MessageEvent": 3,
+      "ActionEvent": 117,
+      "SecurityAnalysisEvent": 84,
+      "ObservationEvent": 117
+    }
+  },
+  "run": {
+    "created_at_utc": "2026-12-22T19:30:38.865812Z",
+    "updated_at_utc": "2026-12-22T19:37:26.395419Z",
+    "model": "openhands/deepseek-v4.1-flash",
+    "selected_repository": null,
+    "selected_branch": null,
+    "agent_kind": "Agent",
+    "cloud_sdk_version": null,
+    "cloud_canvas_version": null,
+    "critic_backend_revision": null
+  },
+  "configuration": {
+    "llm": {
+      "model": "openhands/deepseek-v4.1-flash",
+      "api_mode": "auto",
+      "native_tool_calling": true,
+      "stream": true,
+      "reasoning_effort": "high",
+      "caching_prompt": true,
+      "num_retries": 5,
+      "timeout": 300
+    },
+    "critic": {
+      "kind": "APIBasedCritic",
+      "mode": "finish_and_message",
+      "model_name": "critic",
+      "iterative_refinement": {
+        "success_threshold": 0.9,
+        "max_iterations": 3
+      }
+    },
+    "agent_max_iterations": 500,
+    "confirmation_policy": "NeverConfirm"
+  },
+  "events": [
+    {
+      "index": 0,
+      "timestamp_utc": "2026-12-22T19:30:38.312138+00:00",
+      "kind": "ConversationStateUpdateEvent",
+      "source": "environment",
+      "critic_mode": "finish_and_message",
+      "iterative_refinement": {
+        "success_threshold": 0.9,
+        "max_iterations": 3
+      },
+      "agent_state": {},
+      "execution_status": "idle"
+    },
+    {
+      "index": 2,
+      "timestamp_utc": "2026-12-22T19:30:38.794836+00:00",
+      "kind": "MessageEvent",
+      "source": "user",
+      "prompt": "Implement a standalone Python publication-length validator in an isolated workspace.\n\n\n**Requirements and acceptance criteria:**\n\n\n1. Validate the final payload, including the body, signature, source URL, and hashtags.\n2. Apply a maximum length of 3,000 characters for LinkedIn and 2,200 characters for Instagram.\n3. Accept payloads exactly at the platform limit.\n4. Reject payloads exceeding the limit by one character.\n5. Never silently truncate the payload.\n6. Preserve the complete rejected payload for inspection.\n7. Return a clear validation result containing the platform, actual length, applicable limit, and acceptance status.\n8. Write unit tests and integration tests separately.\n9. Demonstrate that removing the length validation causes the relevant regression tests to fail.\n\n\n**Restrictions:**\n- Use Python standard library only.\n- Use synthetic data.\n- No GitHub access, external API calls, credentials, or production operations.\n- Do not modify external repositories.\n\n\n**Deliverables:**\n- Implementation.\n- Tests and execution results.\n- Acceptance criteria checklist with PASS/FAIL and supporting evidence.\n- Known limitations."
+    },
+    {
+      "index": 301,
+      "timestamp_utc": "2026-12-22T19:35:03.407127+00:00",
+      "kind": "ConversationStateUpdateEvent",
+      "source": "environment",
+      "stats": {
+        "prompt_tokens": 3863161,
+        "completion_tokens": 50012,
+        "cache_read_tokens": 3792556,
+        "cache_write_tokens": 0,
+        "reasoning_tokens": 17923,
+        "context_window": 1000000,
+        "per_turn_token": 95866,
+        "accumulated_cost_reported": 0.0
+      }
+    },
+    {
+      "index": 302,
+      "timestamp_utc": "2026-12-22T19:35:03.415219+00:00",
+      "kind": "ActionEvent",
+      "source": "agent",
+      "tool_name": "finish",
+      "action_kind": "FinishAction",
+      "critic_score": 0.5521184802055359
+    },
+    {
+      "index": 303,
+      "timestamp_utc": "2026-12-22T19:35:05.996007+00:00",
+      "kind": "ObservationEvent",
+      "source": "environment",
+      "tool_name": "finish",
+      "observation_kind": "FinishObservation"
+    },
+    {
+      "index": 304,
+      "timestamp_utc": "2026-12-22T19:35:06.003365+00:00",
+      "kind": "ConversationStateUpdateEvent",
+      "source": "environment",
+      "key": "agent_state",
+      "value": {
+        "iterative_refinement_iteration": 1
+      }
+    },
+    {
+      "index": 305,
+      "timestamp_utc": "2026-12-22T19:35:06.010048+00:00",
+      "kind": "MessageEvent",
+      "source": "user",
+      "generated_retry_message": "The task appears incomplete (iteration 1, predicted success likelihood: 55.2%).\n\nPotential agent issues: Did Not Follow Instruction (71%), Scope Creep (23%)\nPredicted user follow-up needs: Vcs Update Requests (73%), Direction Change (38%)\n\nPlease review what you've done and verify each requirement is met.\nList what's working and what needs fixing, then complete the task."
+    },
+    {
+      "index": 411,
+      "timestamp_utc": "2026-12-22T19:37:24.158201+00:00",
+      "kind": "MessageEvent",
+      "source": "agent",
+      "role": "assistant",
+      "tool_calls": null,
+      "critic_score": 0.5144692659378052,
+      "text_present": true,
+      "provider_continuation_metadata_available": false
+    },
+    {
+      "index": 412,
+      "timestamp_utc": "2026-12-22T19:37:25.581189+00:00",
+      "kind": "ConversationStateUpdateEvent",
+      "source": "environment",
+      "key": "execution_status",
+      "value": "finished"
+    },
+    {
+      "index": 413,
+      "timestamp_utc": "2026-12-22T19:37:25.599338+00:00",
+      "kind": "ConversationStateUpdateEvent",
+      "source": "environment",
+      "stats": {
+        "prompt_tokens": 6849679,
+        "completion_tokens": 76158,
+        "cache_read_tokens": 6757548,
+        "cache_write_tokens": 0,
+        "reasoning_tokens": 29997,
+        "context_window": 1000000,
+        "per_turn_token": 133243,
+        "accumulated_cost_reported": 0.0
+      }
+    },
+    {
+      "index": 414,
+      "timestamp_utc": "2026-12-22T19:37:25.616933+00:00",
+      "kind": "ConversationStateUpdateEvent",
+      "source": "environment",
+      "critic_mode": "finish_and_message",
+      "iterative_refinement": {
+        "success_threshold": 0.9,
+        "max_iterations": 3
+      },
+      "agent_state": {
+        "iterative_refinement_iteration": 1
+      },
+      "execution_status": "finished"
+    }
+  ],
+  "finish_action_indices": [
+    302
+  ],
+  "limitations": [
+    "Raw provider response and continuation marker are not available in the normalized export.",
+    "Cloud build and critic checkpoint are not identified by this export.",
+    "Usage statistics are for the agent; critic transport usage may not be included.",
+    "No second Cloud export was available to independently verify the screenshot-only comparison."
+  ]
+}
