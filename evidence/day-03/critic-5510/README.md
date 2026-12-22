@@ -48,7 +48,7 @@ Only one FinishAction occurs in the 415-event export (index 302). Finalization f
 | Completion tokens | 50,012 | 76,158 | 26,146 |
 | Prompt + completion | 3,913,173 | 6,925,837 | 3,012,664 |
 
-These are agent-reported statistics, not an invoice and not a measurement of separate Critic API usage. Agent accumulated cost reported as zero. The comparison is within the same conversation; it does not establish a causal cost effect across different runs. A separate threshold-0.6 run was observed in screenshots (Critic 73.2%, no need for a retry; 1,234,256 total tokens). Its raw archive was not available for this report and it is not used as a controlled counterfactual.
+These are agent-reported statistics, not an invoice and not a measurement of separate Critic API usage. Agent accumulated cost reported as zero. The comparison is within the same conversation; it does not establish a causal cost effect across different runs. The subsequently supplied Test1.zip verifies the threshold-0.6 run (Critic 73.1774%, no retry; 1,234,256 total tokens). See [two-session comparison](comparison.md) and [sanitized Test 1 export](cloud-test1.json). Both prompts and initial agent configuration were compared directly; this matched observation is not a controlled causal counterfactual.
 
 ## Deterministic source-method reproduction
 
