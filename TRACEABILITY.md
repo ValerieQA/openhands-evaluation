@@ -54,8 +54,8 @@ The checkpoint criteria are defined in issue #1. This is where each is evidenced
 |---|---|---|
 | All documented capabilities inventoried and tagged in scope / conditional / out of scope | Area 13 | not started |
 | Core GitHub / session / status / reliability / UI workflows exercised or explicitly blocked | Areas 01, 09, 10 | not started |
-| Every finding has evidence, severity, priority, duplicate-search record, testable criteria | [Defect register](registers/defect-register.md) | empty |
-| Baseline configuration recorded | [Experiment log](logs/experiment-log.md) | not recorded |
+| Every finding has evidence, severity, priority, duplicate-search record, testable criteria | [Defect register](registers/defect-register.md) | **1 entry, complete on all five** — DEF-001 carries two severity assessments, both with reasoning; the divergence is recorded rather than resolved |
+| Baseline configuration recorded | [Experiment log](logs/experiment-log.md), item [#5](https://github.com/ValerieQA/openhands-evaluation/issues/5) | **partial** — one experiment's environment is recorded; the deployed Cloud build and Critic checkpoint are *absent from the export* and cannot be recorded without maintainer confirmation |
 
 ### Day 7 — Dec 26
 
@@ -77,6 +77,22 @@ The checkpoint criteria are defined in issue #1. This is where each is evidenced
 | Final acceptance matrix and limitations published | Area 14 | not started |
 | Public report contains no private data | Sanitization check, Area 14 | pending |
 | Product verdict recorded separately from evaluation completion | Area 14 | not started |
+
+## Work items → criteria → milestone
+
+Every tracked item on the [project board](https://github.com/users/ValerieQA/projects/6), with the board fields that carry its traceability. Added 2026-12-23.
+
+| Item | Type | PA criteria | Checkpoint | Acceptance result | Status |
+|---|---|---|---|---|---|
+| [#1](https://github.com/ValerieQA/openhands-evaluation/issues/1) Governance: milestones, acceptance criteria, defect triage | Documentation | *defines* PA-01…PA-09 | Day 5 | N/A — it is the source of the criteria | In Progress |
+| [#2](https://github.com/ValerieQA/openhands-evaluation/issues/2) Critic refinement stops with budget remaining | Bug | PA-05, PA-06, PA-09 | Day 7 | **NOT VERIFIED** — AC-4 fails only against a *proposed* criterion | Blocked — maintainer clarification |
+| [#3](https://github.com/ValerieQA/openhands-evaluation/issues/3) *(closed)* | Bug | superseded | Day 7 | N/A | Done — duplicate of #2 |
+| [#4](https://github.com/ValerieQA/openhands-evaluation/issues/4) Capability inventory and requirement-basis validation | Documentation | PA-04, and the basis for any PA-05 finding | Day 5 | NOT VERIFIED | Ready |
+| [#5](https://github.com/ValerieQA/openhands-evaluation/issues/5) Baseline configuration record | Task | PA-06, PA-09 | Day 5 | NOT VERIFIED | Ready |
+
+**#4 is the gating item.** Until the requirement basis is validated against an official page, #2 cannot be stated as a product FAIL — only as a reproducible observation. The board reflects that: #2's acceptance result is NOT VERIFIED, not NO.
+
+**What this table does not claim.** Four items against fourteen areas is not coverage. Areas 01–11, 13 and 14 have no tracked item yet, and deliberately no placeholder item either: an empty ticket per area would make the board look populated while changing nothing about what has been executed.
 
 ## Requirement-basis classification
 

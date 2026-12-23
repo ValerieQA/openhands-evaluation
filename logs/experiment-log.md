@@ -61,3 +61,27 @@ Day 1 = 2026-12-20. One evaluation session has produced evidence (Day 3). The se
 **Baseline configuration:** the Day 3 session above records a full configuration, and it is the de facto baseline: free `openhands/deepseek-v4.1-flash`, High reasoning. Two items remain **unknown and outstanding** — the Cloud SDK build and the Critic checkpoint, neither of which appears in the export. Recording them requires confirmation from maintainers.
 
 **Next action:** Area 13 — inventory documented capabilities with source URLs and access dates, and validate the requirement basis of each platform criterion. This now has a concrete first consumer: DEF-001's expected behaviour is a proposed criterion, and whether it is a documented requirement decides whether that finding can ever support a product FAIL.
+
+---
+
+## 2026-12-23 — Governance integration (not a test session)
+
+**Objective:** bring every tracked work item under the requirements of the governance record, issue [#1](https://github.com/ValerieQA/openhands-evaluation/issues/1) — acceptance criteria, requirement traceability, milestone assignment, defect-triage fields.
+
+**Configuration:** not applicable. No OpenHands session was run, no model was called, no credit was spent.
+
+**Done:**
+
+- Project board [#6](https://github.com/users/ValerieQA/projects/6) given the triage fields #1 requires: *PA criteria*, *Checkpoint*, *Severity*, *Priority*, *Acceptance result*, *Attribution*, *Evidence status*, *Duplicate search*, *Item type*. Board status options set to #1's workflow — Backlog, Ready, In Progress, Review, Retest, Done, Blocked.
+- All tracked items added and every field populated: #1, #2, #3, #4, #5. Values read back from the board after writing.
+- [TRACEABILITY.md](../TRACEABILITY.md) gained a work-items table mapping each item to its criteria, checkpoint and acceptance result.
+
+**What the audit actually found.** The instruction was to audit existing work items against #1. There was **one** pre-existing item — #1 itself — plus #2, filed the same day. There was no board and no other ticket, so for the items created in this session "auditing" meant writing them conformant rather than retrofitting criteria onto existing ones. That is a weaker claim than an audit of an established backlog, and it is stated here rather than presented as a completed review. **No placeholder item was created for the twelve unexecuted areas.** Fourteen empty tickets would have made the board look populated without changing what has been executed.
+
+**A duplicate was created and has been withdrawn.** Issue #3 was filed for the Critic finding already tracked by #2, which was filed first. #3 is closed as a duplicate of #2 with the linkage recorded on GitHub, kept on the board under Done rather than deleted, and its two non-overlapping points carried into #4 and into the register. The cause: #1's duplicate-search rule was applied to upstream filings but never to this repository's own issue list. The rule is now written to cover both, dated.
+
+**Severity divergence, recorded not resolved.** #2 assesses the finding **S2 / P2**; the independent reassessment written before #2 was found reached **S3 / P1**. #2 is the pre-existing record and governs the board. Both lines of reasoning stay in the register; neither was deleted to make the entry look decided.
+
+**Acceptance outcomes:** none. No criterion was exercised. Every acceptance result on the board is N/A or NOT VERIFIED; nothing is marked passed.
+
+**Next action:** unchanged — item [#4](https://github.com/ValerieQA/openhands-evaluation/issues/4), validate the requirement basis against official documentation. It gates whether #2 can ever be stated as a product FAIL rather than a reproducible observation.
