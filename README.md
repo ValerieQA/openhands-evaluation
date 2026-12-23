@@ -53,7 +53,7 @@ Each area has its own file with scope, test cases and status.
 | 09 | [Session stability and recovery](areas/09-session-stability-and-recovery.md) | not started |
 | 10 | [UI/UX and accessibility](areas/10-ui-ux-and-accessibility.md) | not started |
 | 11 | [Performance and cost efficiency](areas/11-performance-and-cost.md) | not started |
-| 12 | [Multi-agent collaboration](areas/12-multi-agent-collaboration.md) | not started |
+| 12 | [Multi-agent collaboration](areas/12-multi-agent-collaboration.md) | **partially executed** |
 | 13 | [Documentation coverage](areas/13-documentation-coverage.md) | not started |
 | 14 | [Final evaluation and recommendations](areas/14-final-evaluation.md) | not started |
 
@@ -76,8 +76,8 @@ Full detail in **[METHODOLOGY.md](METHODOLOGY.md)**. In short:
 
 | Artifact | Purpose |
 |---|---|
-| [Experiment log](logs/experiment-log.md) | One dated entry per session: what was attempted, what happened, what it cost |
-| [Defect register](registers/defect-register.md) | Product defects found in OpenHands itself, with severity and status |
+| [Experiment log](logs/experiment-log.md) | One dated entry per session: what was attempted, what happened, what it cost — 1 session |
+| [Defect register](registers/defect-register.md) | Product defects found in OpenHands itself, with severity and status — 1 entry |
 | [Model comparison matrix](registers/model-comparison-matrix.md) | The same task across models, under equivalent conditions |
 
 ## Templates
@@ -91,7 +91,7 @@ Work is tracked on the project board **OpenHands — Independent QA & Engineerin
 
 ## Status
 
-Early. The structure and method are established; execution is beginning. Dated entries in the experiment log are the record of what has actually been run — the area tables above are scope, not achievement.
+Day 3 of the evaluation window (Day 1 = 2026-12-20). The structure and method are established, and one case has produced evidence — Critic iterative-refinement termination, in Area 12. Dated entries in the [experiment log](logs/experiment-log.md) are the record of what has actually been run; the area tables above are scope, not achievement.
 
 ## Licence
 

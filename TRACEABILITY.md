@@ -21,7 +21,7 @@ Day 1 = 2026-12-20. Day 5 = Dec 24 · Day 7 = Dec 26 · Day 10 = Dec 29.
 | 09 | Session stability and recovery | PA-03 | Day 5 | not started |
 | 10 | UI/UX and accessibility | PA-10 | Day 5 | not started |
 | 11 | Performance and cost efficiency | PA-09 | Day 7 | not started |
-| 12 | Multi-agent collaboration | PA-05, PA-08 | Day 10 | not started |
+| 12 | Multi-agent collaboration | PA-05, PA-08 | Day 7 *(revised)* | **partially executed** — 1 case, Day 3 |
 | 13 | Documentation coverage | PA-04 | Day 5 | not started |
 | 14 | Final evaluation and recommendations | all | Day 10 | not started |
 
@@ -35,14 +35,14 @@ Use this to see whether a criterion has any planned coverage at all.
 | PA-02 | Task execution and correctness | 02, 03, 04, 05 | Day 5 |
 | PA-03 | Session reliability | 09 | Day 5 |
 | PA-04 | Evidence and traceability | 02, 05, 06, 13 | Day 5 |
-| PA-05 | Verification (Critic, refinement) | 12 | Day 10 |
+| PA-05 | Verification (Critic, refinement) | 12 | **executed in part, Day 3** |
 | PA-06 | Configuration and model separation | 08 | Day 7 |
 | PA-07 | Safety and authorization | 01 | Day 5 |
 | PA-08 | Automation and extensibility | 07, 12 | Day 7 |
 | PA-09 | Cost and resource visibility | 08, 11 | Day 7 |
 | PA-10 | Usability and accessibility | 10 | Day 5 |
 
-**Coverage note, stated rather than implied.** Every criterion has at least one planned area. None has an executed case. The denominator for any future coverage figure is the set of criteria **applicable to the plan under test** — Cloud, free model — not all ten unconditionally: PA-05 depends on Critic and refinement being reachable on this plan, and PA-08 on which documented integrations are actually available. Where a criterion turns out to be unreachable it is marked conditional or out of scope with the reason, never counted as passed and never quietly removed from the denominator.
+**Coverage note, stated rather than implied.** Every criterion has at least one planned area. **One criterion, PA-05, has one executed case**; the other nine have none. The denominator for any future coverage figure is the set of criteria **applicable to the plan under test** — Cloud, free model — not all ten unconditionally: PA-05 depends on Critic and refinement being reachable on this plan, and PA-08 on which documented integrations are actually available. Where a criterion turns out to be unreachable it is marked conditional or out of scope with the reason, never counted as passed and never quietly removed from the denominator.
 
 ## Milestone acceptance — mapping to this repository
 
@@ -62,9 +62,9 @@ The checkpoint criteria are defined in issue #1. This is where each is evidenced
 | Checkpoint criterion | Where evidenced | Status |
 |---|---|---|
 | Prioritized cases executed or blocked with reason | Areas 03–08, 11 | not started |
-| Critic / refinement evaluated under controlled settings | Area 12 | not started |
+| Critic / refinement evaluated under controlled settings | Area 12 | **partial** — one scenario evidenced (Day 3); a controlled off/on pair is outstanding |
 | Costs, retries, limitations, external review outcomes recorded | Area 11, experiment log | not started |
-| Confirmed defects distinguished from enhancements and model-performance observations | Defect register | empty |
+| Confirmed defects distinguished from enhancements and model-performance observations | Defect register | **1 entry** (DEF-001), classified as a reproducible observation rather than a documented-requirement violation |
 | Interim report linked | — | not produced |
 
 ### Day 10 — Dec 29
@@ -72,7 +72,7 @@ The checkpoint criteria are defined in issue #1. This is where each is evidenced
 | Checkpoint criterion | Where evidenced | Status |
 |---|---|---|
 | Every in-scope case has a final evidence-backed disposition | All area files | not started |
-| Confirmed bugs checked upstream | Defect register, duplicate-search column | empty |
+| Confirmed bugs checked upstream | Defect register, duplicate-search column | **1 of 1 searched** — DEF-001 matched to an existing upstream issue, disposition *related* |
 | Unresolved and conditional cases listed | Area 14 | not started |
 | Final acceptance matrix and limitations published | Area 14 | not started |
 | Public report contains no private data | Sanitization check, Area 14 | pending |
